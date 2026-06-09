@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lourenz Jay Salvador — Information Technology Student, Web Developer & UI/UX Enthusiast. Building modern, high-performance web experiences." />
+  <meta name="keywords" content="Lourenz Jay Salvador, Web Developer, UI/UX, React, Node.js, Portfolio, Philippines" />
+  <meta name="author" content="Lourenz Jay Salvador" />
+  <meta property="og:title" content="Lourenz Jay Salvador — Web Developer & UI/UX Enthusiast" />
+  <meta property="og:description" content="IT Student & Web Developer crafting exceptional digital experiences." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Lourenz Jay Salvador — Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ LOADER ░░ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-letter">L</span>
+      <span class="loader-letter">J</span>
+      <span class="loader-letter">S</span>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- ░░ CUSTOM CURSOR ░░ -->
+  <div id="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="#hero" class="nav-logo" aria-label="Lourenz Jay Salvador home">
+        <span class="logo-bracket">&lt;</span>LJS<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle dark/light mode" title="Toggle theme">
+          <i class="fas fa-moon" id="theme-icon"></i>
+        </button>
+        <a href="#" class="btn btn-sm" download aria-label="Download resume">
+          <i class="fas fa-download"></i> Resume
+        </a>
+        <button class="nav-hamburger" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <div class="nav-mobile" id="nav-mobile" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ░░ HERO ░░ -->
+    <section id="hero" aria-label="Hero introduction">
+      <div class="hero-mesh" aria-hidden="true">
+        <div class="mesh-orb orb-1"></div>
+        <div class="mesh-orb orb-2"></div>
+        <div class="mesh-orb orb-3"></div>
+      </div>
+      <div class="hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Available for opportunities
+          </div>
+          <h1 class="hero-name">
+            Lourenz Jay<br /><span class="name-accent">Salvador</span>
+          </h1>
+          <p class="hero-title">
+            <span class="typed-wrapper">
+              <span id="typed-text"></span><span class="typed-cursor">|</span>
+            </span>
+          </p>
+          <p class="hero-tagline">
+            Turning ideas into polished, high-performance digital experiences — from pixel-perfect UIs to scalable back-end systems.
+          </p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary">
+              <i class="fas fa-paper-plane"></i> Hire Me
+            </a>
+            <a href="#projects" class="btn btn-outline">
+              <i class="fas fa-folder-open"></i> View Projects
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <i class="fas fa-envelope"></i> Contact Me
+            </a>
+          </div>
+          <div class="hero-socials">
+            <a href="#" aria-label="GitHub" class="social-icon"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Email" class="social-icon"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="profile-frame">
+            <div class="profile-ring ring-1" aria-hidden="true"></div>
+            <div class="profile-ring ring-2" aria-hidden="true"></div>
+            <div class="profile-img-wrap">
+              <div class="profile-placeholder" aria-label="Profile photo of Lourenz Jay Salvador">
+                <i class="fas fa-user"></i>
+                <span>LJS</span>
+              </div>
+            </div>
+            <div class="profile-badge badge-code" aria-hidden="true">
+              <i class="fas fa-code"></i> Full-Stack Dev
+            </div>
+            <div class="profile-badge badge-ui" aria-hidden="true">
+              <i class="fas fa-palette"></i> UI/UX
+            </div>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-card glass">
+              <span class="stat-num" data-target="20">0</span>+
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-card glass">
+              <span class="stat-num" data-target="15">0</span>+
+              <span class="stat-label">Technologies</span>
+            </div>
+            <div class="stat-card glass">
+              <span class="stat-num" data-target="5">0</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+        <i class="fas fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ░░ ABOUT ░░ -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="section-container">
+        <div class="section-eyebrow reveal">
+          <span>01 — About</span>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <h2 id="about-heading" class="section-title">Crafting Digital<br /><span class="accent">Experiences</span> with Purpose</h2>
+            <p class="about-lead">
+              I'm an Information Technology student with a deep passion for building products that are as functional as they are beautiful. I believe great software is an intersection of elegant code, thoughtful design, and genuine user empathy.
+            </p>
+            <p class="about-body">
+              My journey started with curiosity — I wanted to know how websites worked, then how to build them, then how to make them extraordinary. Today, I work across the full stack with a strong focus on front-end architecture and user experience design.
+            </p>
+            <p class="about-body">
+              I'm a natural problem-solver who thrives under pressure, adapts quickly to new technologies, and leads with initiative. Whether collaborating with a team or shipping solo, I bring focus, creativity, and accountability to everything I build.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <i class="fas fa-bolt"></i>
+                <div>
+                  <strong>Fast Learner</strong>
+                  <span>Adapt to new stacks quickly</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <i class="fas fa-users"></i>
+                <div>
+                  <strong>Team Leader</strong>
+                  <span>Led multiple group projects</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <i class="fas fa-lightbulb"></i>
+                <div>
+                  <strong>Problem Solver</strong>
+                  <span>Analytical & creative thinking</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="about-cards reveal">
+            <div class="info-card glass">
+              <div class="info-card-icon"><i class="fas fa-graduation-cap"></i></div>
+              <div>
+                <h3>BS Information Technology</h3>
+                <p>Currently enrolled · Expected 2026</p>
+              </div>
+            </div>
+            <div class="info-card glass">
+              <div class="info-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <h3>Based in Philippines</h3>
+                <p>Open to remote &amp; on-site roles worldwide</p>
+              </div>
+            </div>
+            <div class="info-card glass">
+              <div class="info-card-icon"><i class="fas fa-trophy"></i></div>
+              <div>
+                <h3>Dean's Lister</h3>
+                <p>Consistent academic excellence</p>
+              </div>
+            </div>
+            <div class="info-card glass">
+              <div class="info-card-icon"><i class="fas fa-heart"></i></div>
+              <div>
+                <h3>Passions</h3>
+                <p>Open source · Design systems · AI/ML</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ SKILLS ░░ -->
+    <section id="skills" class="section-alt" aria-labelledby="skills-heading">
+      <div class="section-container">
+        <div class="section-eyebrow reveal"><span>02 — Skills</span></div>
+        <h2 id="skills-heading" class="section-title centered reveal">
+          My <span class="accent">Technical</span> Arsenal
+        </h2>
+        <p class="section-subtitle reveal">A curated stack of tools and technologies I've honed through real projects and relentless practice.</p>
+
+        <div class="skills-grid">
+          <!-- Frontend -->
+          <div class="skill-category glass reveal">
+            <div class="skill-cat-header">
+              <i class="fas fa-desktop"></i>
+              <h3>Frontend</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-meta"><span>HTML5</span><span>95%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta"><span>CSS3 / SCSS</span><span>90%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta"><span>JavaScript</span><span>85%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta"><span>React</span><span>80%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend -->
+          <div class="skill-category glass reveal">
+            <div class="skill-cat-header">
+              <i class="fas fa-server"></i>
+              <h3>Backend</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-meta"><span>Node.js</span><span>75%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta"><span>PHP</span><span>80%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta"><span>REST APIs</span><span>78%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Database -->
+          <div class="skill-category glass reveal">
+            <div class="skill-cat-header">
+              <i class="fas fa-database"></i>
+              <h3>Database</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-meta"><span>MySQL</span><span>85%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta"><span>MongoDB</span><span>70%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="skill-category glass reveal">
+            <div class="skill-cat-header">
+              <i class="fas fa-wrench"></i>
+              <h3>Tools &amp; Design</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-meta"><span>Git / GitHub</span><span>88%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta"><span>Figma</span><span>82%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta"><span>VS Code</span><span>95%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tech Badges -->
+        <div class="tech-badges reveal">
+          <span class="tech-badge"><i class="fab fa-html5"></i> HTML5</span>
+          <span class="tech-badge"><i class="fab fa-css3-alt"></i> CSS3</span>
+          <span class="tech-badge"><i class="fab fa-js-square"></i> JavaScript</span>
+          <span class="tech-badge"><i class="fab fa-react"></i> React</span>
+          <span class="tech-badge"><i class="fab fa-node-js"></i> Node.js</span>
+          <span class="tech-badge"><i class="fab fa-php"></i> PHP</span>
+          <span class="tech-badge"><i class="fas fa-database"></i> MySQL</span>
+          <span class="tech-badge"><i class="fas fa-leaf"></i> MongoDB</span>
+          <span class="tech-badge"><i class="fab fa-git-alt"></i> Git</span>
+          <span class="tech-badge"><i class="fab fa-github"></i> GitHub</span>
+          <span class="tech-badge"><i class="fab fa-figma"></i> Figma</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ PROJECTS ░░ -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="section-container">
+        <div class="section-eyebrow reveal"><span>03 — Projects</span></div>
+        <h2 id="projects-heading" class="section-title centered reveal">
+          Selected <span class="accent">Work</span>
+        </h2>
+        <p class="section-subtitle reveal">Real projects. Real impact. Each one built to solve a genuine problem with clean, maintainable code.</p>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs reveal" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web Apps</button>
+          <button class="filter-btn" data-filter="ui">UI/UX</button>
+          <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+
+          <article class="project-card glass reveal" data-category="fullstack" tabindex="0">
+            <div class="project-img">
+              <div class="project-mockup">
+                <div class="mockup-bar"></div>
+                <div class="mockup-content">
+                  <div class="mockup-line wide"></div>
+                  <div class="mockup-line medium"></div>
+                  <div class="mockup-grid">
+                    <div class="mockup-block"></div>
+                    <div class="mockup-block"></div>
+                    <div class="mockup-block"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-sm btn-primary" aria-label="Live demo of E-Commerce Platform">Live Demo</a>
+                <a href="#" class="btn btn-sm btn-outline" aria-label="GitHub repo for E-Commerce Platform"><i class="fab fa-github"></i> Code</a>
+              </div>
+              <span class="project-featured-badge">Featured</span>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">MySQL</span>
+              </div>
+              <h3>E-Commerce Platform</h3>
+              <p>A full-featured online store with cart management, secure checkout, inventory tracking, and a real-time admin analytics dashboard.</p>
+            </div>
+          </article>
+
+          <article class="project-card glass reveal" data-category="ui" tabindex="0">
+            <div class="project-img">
+              <div class="project-mockup mockup-purple">
+                <div class="mockup-bar"></div>
+                <div class="mockup-content">
+                  <div class="mockup-circle"></div>
+                  <div class="mockup-line wide"></div>
+                  <div class="mockup-line short"></div>
+                </div>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-sm btn-primary">Live Demo</a>
+                <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> Code</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">Figma</span>
+                <span class="tag">React</span>
+                <span class="tag">CSS</span>
+              </div>
+              <h3>Student Management System UI</h3>
+              <p>A clean, accessible design system and UI for a university student portal — built in Figma and implemented in React with full responsiveness.</p>
+            </div>
+          </article>
+
+          <article class="project-card glass reveal" data-category="web" tabindex="0">
+            <div class="project-img">
+              <div class="project-mockup mockup-teal">
+                <div class="mockup-bar"></div>
+                <div class="mockup-content">
+                  <div class="mockup-line medium"></div>
+                  <div class="mockup-chart"></div>
+                </div>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-sm btn-primary">Live Demo</a>
+                <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> Code</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <h3>Clinic Appointment System</h3>
+              <p>A web-based scheduling platform for a local clinic — patients book appointments online, and staff manage availability via an admin panel.</p>
+            </div>
+          </article>
+
+          <article class="project-card glass reveal" data-category="fullstack" tabindex="0">
+            <div class="project-img">
+              <div class="project-mockup mockup-orange">
+                <div class="mockup-bar"></div>
+                <div class="mockup-content">
+                  <div class="mockup-kanban">
+                    <div class="kanban-col"></div>
+                    <div class="kanban-col"></div>
+                    <div class="kanban-col"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-sm btn-primary">Live Demo</a>
+                <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> Code</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">MongoDB</span>
+              </div>
+              <h3>Task Management App</h3>
+              <p>A real-time collaborative task board with drag-and-drop, team workspaces, notifications, and productivity analytics.</p>
+            </div>
+          </article>
+
+          <article class="project-card glass reveal" data-category="ui" tabindex="0">
+            <div class="project-img">
+              <div class="project-mockup mockup-rose">
+                <div class="mockup-bar"></div>
+                <div class="mockup-content">
+                  <div class="mockup-nav"></div>
+                  <div class="mockup-hero-block"></div>
+                </div>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-sm btn-primary">Live Demo</a>
+                <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> Code</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">Figma</span>
+              </div>
+              <h3>NGO Landing Page</h3>
+              <p>A high-converting landing page designed pro-bono for a local non-profit, with compelling storytelling and donation CTA integration.</p>
+            </div>
+          </article>
+
+          <article class="project-card glass reveal" data-category="web" tabindex="0">
+            <div class="project-img">
+              <div class="project-mockup mockup-indigo">
+                <div class="mockup-bar"></div>
+                <div class="mockup-content">
+                  <div class="mockup-table">
+                    <div class="table-row"></div>
+                    <div class="table-row"></div>
+                    <div class="table-row"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-sm btn-primary">Live Demo</a>
+                <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> Code</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">Bootstrap</span>
+              </div>
+              <h3>Inventory Management System</h3>
+              <p>A web-based system for a small business to manage stock, generate reports, and track supplier orders with user role management.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Analytics Dashboard Mockup -->
+        <div class="analytics-section reveal">
+          <div class="analytics-card glass">
+            <div class="analytics-header">
+              <h3><i class="fas fa-chart-line"></i> Project Analytics Overview</h3>
+              <span class="analytics-badge">Dashboard Mockup</span>
+            </div>
+            <div class="analytics-grid">
+              <div class="analytics-stat">
+                <span class="a-num">20+</span>
+                <span class="a-label">Total Projects</span>
+                <span class="a-trend up"><i class="fas fa-arrow-up"></i> 40%</span>
+              </div>
+              <div class="analytics-stat">
+                <span class="a-num">1.2k</span>
+                <span class="a-label">GitHub Commits</span>
+                <span class="a-trend up"><i class="fas fa-arrow-up"></i> 22%</span>
+              </div>
+              <div class="analytics-stat">
+                <span class="a-num">98%</span>
+                <span class="a-label">Client Satisfaction</span>
+                <span class="a-trend up"><i class="fas fa-arrow-up"></i> 5%</span>
+              </div>
+              <div class="analytics-stat">
+                <span class="a-num">8</span>
+                <span class="a-label">Active Repos</span>
+                <span class="a-trend neutral"><i class="fas fa-minus"></i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ░░ EXPERIENCE & EDUCATION ░░ -->
+    <section id="experience" class="section-alt" aria-labelledby="experience-heading">
+      <div class="section-container">
+        <div class="section-eyebrow reveal"><span>04 — Experience</span></div>
+        <h2 id="experience-heading" class="section-title centered reveal">
+          Journey &amp; <span class="accent">Milestones</span>
+        </h2>
+
+        <div class="timeline-tabs reveal" role="group" aria-label="Switch between experience and education">
+          <button class="timeline-tab active" data-tab="experience">Experience</button>
+          <button class="timeline-tab" data-tab="education">Education</button>
+        </div>
+
+        <div class="timeline" id="timeline-experience">
+          <div class="timeline-item reveal" data-side="left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <div class="tl-header">
+                <div>
+                  <h3>Web Development Intern</h3>
+                  <span class="tl-company">Tech Solutions Inc.</span>
+                </div>
+                <span class="tl-date">Jan 2024 – Apr 2024</span>
+              </div>
+              <p>Contributed to the front-end development of a customer-facing web portal using React and Tailwind CSS. Collaborated with senior devs, participated in daily standups, and shipped three key features independently.</p>
+              <div class="tl-tags">
+                <span class="tag">React</span><span class="tag">Tailwind</span><span class="tag">Git</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item reveal" data-side="right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <div class="tl-header">
+                <div>
+                  <h3>Freelance Web Developer</h3>
+                  <span class="tl-company">Self-Employed</span>
+                </div>
+                <span class="tl-date">2023 – Present</span>
+              </div>
+              <p>Designed and developed custom websites for small businesses and non-profits in the Philippines. Delivered 5+ projects on time, managing client communication, design, and deployment end-to-end.</p>
+              <div class="tl-tags">
+                <span class="tag">HTML/CSS</span><span class="tag">PHP</span><span class="tag">MySQL</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item reveal" data-side="left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <div class="tl-header">
+                <div>
+                  <h3>IT Organization Officer</h3>
+                  <span class="tl-company">BSIT Student Council</span>
+                </div>
+                <span class="tl-date">2022 – 2024</span>
+              </div>
+              <p>Led the technical committee for the IT department's annual hackathon and coding bootcamp, coordinating 50+ participants and managing event logistics and sponsorships.</p>
+              <div class="tl-tags">
+                <span class="tag">Leadership</span><span class="tag">Event Management</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline hidden" id="timeline-education">
+          <div class="timeline-item reveal" data-side="left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <div class="tl-header">
+                <div>
+                  <h3>BS Information Technology</h3>
+                  <span class="tl-company">University of the Philippines / Local University</span>
+                </div>
+                <span class="tl-date">2022 – 2026</span>
+              </div>
+              <p>Pursuing a Bachelor's degree in Information Technology with specialization in Web and Mobile Development. Consistently on the Dean's List. Thesis: "AI-Powered Scheduling System for Academic Institutions."</p>
+              <div class="tl-tags">
+                <span class="tag">Dean's List</span><span class="tag">Thesis</span><span class="tag">GPA 1.5</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item reveal" data-side="right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <div class="tl-header">
+                <div>
+                  <h3>Meta Front-End Developer Certificate</h3>
+                  <span class="tl-company">Coursera · Meta</span>
+                </div>
+                <span class="tl-date">2023</span>
+              </div>
+              <p>Completed the 9-course Meta Front-End Developer Professional Certificate covering React, advanced CSS, JavaScript, and UX/UI design principles.</p>
+              <div class="tl-tags">
+                <span class="tag">Certification</span><span class="tag">React</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item reveal" data-side="left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <div class="tl-header">
+                <div>
+                  <h3>AWS Cloud Practitioner Essentials</h3>
+                  <span class="tl-company">Amazon Web Services</span>
+                </div>
+                <span class="tl-date">2024</span>
+              </div>
+              <p>Earned the AWS Cloud Practitioner certification, demonstrating foundational knowledge of AWS cloud services, architecture, and deployment models.</p>
+              <div class="tl-tags">
+                <span class="tag">Cloud</span><span class="tag">AWS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ░░ TESTIMONIALS ░░ -->
+    <section id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="section-container">
+        <div class="section-eyebrow reveal"><span>05 — Testimonials</span></div>
+        <h2 id="testimonials-heading" class="section-title centered reveal">
+          What People <span class="accent">Say</span>
+        </h2>
+        <p class="section-subtitle reveal">Words from the people I've had the privilege of working with.</p>
+
+        <div class="testimonials-grid">
+
+          <article class="testimonial-card glass reveal">
+            <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="testi-text">"Lourenz delivered our website ahead of schedule and exceeded every design expectation. His attention to detail and communication skills are genuinely rare — I wouldn't hesitate to work with him again."</p>
+            <div class="testi-author">
+              <div class="testi-avatar" aria-hidden="true">MR</div>
+              <div>
+                <strong>Maria Reyes</strong>
+                <span>Owner, Reyes Bakeshop</span>
+              </div>
+              <div class="testi-stars" aria-label="5 out of 5 stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card glass reveal">
+            <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="testi-text">"As his OJT supervisor, I watched Lourenz independently tackle complex front-end problems that stumped other interns. He's a fast learner, a team player, and someone I'd confidently recommend to any tech company."</p>
+            <div class="testi-author">
+              <div class="testi-avatar" aria-hidden="true">JT</div>
+              <div>
+                <strong>James Tan</strong>
+                <span>Senior Dev, Tech Solutions Inc.</span>
+              </div>
+              <div class="testi-stars" aria-label="5 out of 5 stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card glass reveal">
+            <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="testi-text">"He built our clinic's scheduling system from scratch — intuitive, reliable, and beautifully designed. Patients and staff both love it. Lourenz brought both technical expertise and genuine care to the project."</p>
+            <div class="testi-author">
+              <div class="testi-avatar" aria-hidden="true">DC</div>
+              <div>
+                <strong>Dr. Ana Cruz</strong>
+                <span>Director, Cruz Medical Clinic</span>
+              </div>
+              <div class="testi-stars" aria-label="5 out of 5 stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ AI CHATBOT PLACEHOLDER ░░ -->
+    <section id="ai-assistant" class="section-alt" aria-labelledby="ai-heading">
+      <div class="section-container">
+        <div class="section-eyebrow reveal"><span>06 — AI Assistant</span></div>
+        <h2 id="ai-heading" class="section-title centered reveal">
+          Meet <span class="accent">LJS Bot</span>
+        </h2>
+        <p class="section-subtitle reveal">Have a quick question? My AI-powered assistant knows everything about my work, skills, and availability.</p>
+
+        <div class="chatbot-wrapper reveal">
+          <div class="chatbot-card glass">
+            <div class="chatbot-header">
+              <div class="chatbot-avatar"><i class="fas fa-robot"></i></div>
+              <div>
+                <strong>LJS Assistant</strong>
+                <span class="chatbot-status"><span class="status-dot"></span>Online</span>
+              </div>
+              <span class="chatbot-badge">Powered by AI</span>
+            </div>
+            <div class="chatbot-messages" aria-live="polite">
+              <div class="chat-msg bot">
+                <div class="chat-bubble">👋 Hi! I'm LJS Bot. Ask me about Lourenz's skills, availability, or projects!</div>
+              </div>
+              <div class="chat-msg bot">
+                <div class="chat-bubble">Try: "What tech stack does he use?" or "Is he available for freelance?"</div>
+              </div>
+            </div>
+            <div class="chatbot-input">
+              <input type="text" placeholder="Ask me anything about Lourenz..." aria-label="Chat input" class="chat-input" />
+              <button class="btn btn-primary btn-sm" aria-label="Send message" id="chat-send">
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </div>
+            <p class="chatbot-note">⚡ AI integration coming soon — subscribe for updates</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ CONTACT ░░ -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="section-container">
+        <div class="section-eyebrow reveal"><span>07 — Contact</span></div>
+        <h2 id="contact-heading" class="section-title centered reveal">
+          Let's Build Something <span class="accent">Together</span>
+        </h2>
+        <p class="section-subtitle reveal">I'm actively looking for internships, full-time roles, and freelance projects. If you have an exciting opportunity, let's talk.</p>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h3>Get in Touch</h3>
+            <p>Whether you have a project in mind, a question about my work, or just want to say hello — my inbox is always open.</p>
+
+            <div class="contact-details">
+              <a href="mailto:lourenzjay@email.com" class="contact-item glass">
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <strong>Email</strong>
+                  <span>lourenzjay@email.com</span>
+                </div>
+              </a>
+              <a href="tel:+639000000000" class="contact-item glass">
+                <i class="fas fa-phone"></i>
+                <div>
+                  <strong>Phone</strong>
+                  <span>+63 900 000 0000</span>
+                </div>
+              </a>
+              <a href="#" class="contact-item glass" aria-label="LinkedIn profile">
+                <i class="fab fa-linkedin-in"></i>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <span>linkedin.com/in/lourenzjay</span>
+                </div>
+              </a>
+              <a href="#" class="contact-item glass" aria-label="GitHub profile">
+                <i class="fab fa-github"></i>
+                <div>
+                  <strong>GitHub</strong>
+                  <span>github.com/lourenzjay</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal">
+            <div class="contact-form glass">
+              <h3>Send a Message</h3>
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="name" required aria-required="true" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@company.com" autocomplete="email" required aria-required="true" />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Project Inquiry / Job Opportunity" required aria-required="true" />
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required aria-required="true"></textarea>
+              </div>
+              <button type="button" class="btn btn-primary btn-full" id="send-btn">
+                <i class="fas fa-paper-plane"></i> Send Message
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer id="footer" role="contentinfo">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo" aria-label="Back to top">
+            <span class="logo-bracket">&lt;</span>LJS<span class="logo-bracket">/&gt;</span>
+          </a>
+          <p>Building digital experiences that matter — one line of code at a time.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="#about">About</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#experience">Experience</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>More</h4>
+            <ul>
+              <li><a href="#testimonials">Testimonials</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="#" download>Download CV</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Lourenz Jay Salvador. All rights reserved.</p>
+        <p>Designed & Built with <i class="fas fa-heart" aria-label="love"></i> by Lourenz</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="back-to-top" aria-label="Scroll back to top" title="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script>
+  // ─── LOADER ─────────────────────────────────────────────
+  window.addEventListener('load', () => {
+    const loader = document.getElementById('loader');
+    setTimeout(() => {
+      loader.classList.add('hidden');
+    }, 1600);
+  });
+
+  // ─── CUSTOM CURSOR ───────────────────────────────────────
+  const dot  = document.getElementById('cursor-dot');
+  const ring = document.getElementById('cursor-ring');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX; my = e.clientY;
+    dot.style.left  = mx + 'px';
+    dot.style.top   = my + 'px';
+  });
+  function animateCursor() {
+    rx += (mx - rx) * 0.12;
+    ry += (my - ry) * 0.12;
+    ring.style.left = rx + 'px';
+    ring.style.top  = ry + 'px';
+    requestAnimationFrame(animateCursor);
+  }
+  animateCursor();
+  document.querySelectorAll('a, button, input, textarea, .project-card, .filter-btn').forEach(el => {
+    el.addEventListener('mouseenter', () => ring.classList.add('expanded'));
+    el.addEventListener('mouseleave', () => ring.classList.remove('expanded'));
+  });
+
+  // ─── NAVBAR ──────────────────────────────────────────────
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 50);
+    document.getElementById('back-to-top').classList.toggle('visible', window.scrollY > 400);
+  });
+  const navToggle  = document.getElementById('nav-toggle');
+  const navMobile  = document.getElementById('nav-mobile');
+  navToggle.addEventListener('click', () => {
+    const open = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!open));
+    navMobile.setAttribute('aria-hidden', String(open));
+    navToggle.classList.toggle('open');
+    navMobile.classList.toggle('open');
+  });
+  document.querySelectorAll('.nav-mobile .nav-link').forEach(link => {
+    link.addEventListener('click', () => {
+      navToggle.setAttribute('aria-expanded', 'false');
+      navMobile.setAttribute('aria-hidden', 'true');
+      navToggle.classList.remove('open');
+      navMobile.classList.remove('open');
+    });
+  });
+
+  // ─── THEME TOGGLE ────────────────────────────────────────
+  const html      = document.documentElement;
+  const themeBtn  = document.getElementById('theme-toggle');
+  const themeIcon = document.getElementById('theme-icon');
+  const saved     = localStorage.getItem('theme') || 'dark';
+  html.setAttribute('data-theme', saved);
+  themeIcon.className = saved === 'dark' ? 'fas fa-moon' : 'fas fa-sun';
+  themeBtn.addEventListener('click', () => {
+    const isDark = html.getAttribute('data-theme') === 'dark';
+    const next   = isDark ? 'light' : 'dark';
+    html.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+    themeIcon.className = next === 'dark' ? 'fas fa-moon' : 'fas fa-sun';
+  });
+
+  // ─── TYPED TEXT ──────────────────────────────────────────
+  const phrases = [
+    'Information Technology Student',
+    'Web Developer',
+    'UI/UX Enthusiast',
+    'Full-Stack Builder',
+    'Problem Solver'
+  ];
+  let pIdx = 0, cIdx = 0, deleting = false;
+  const typedEl = document.getElementById('typed-text');
+  function type() {
+    const current = phrases[pIdx];
+    if (!deleting) {
+      typedEl.textContent = current.slice(0, ++cIdx);
+      if (cIdx === current.length) { deleting = true; setTimeout(type, 1800); return; }
+    } else {
+      typedEl.textContent = current.slice(0, --cIdx);
+      if (cIdx === 0) { deleting = false; pIdx = (pIdx + 1) % phrases.length; }
+    }
+    setTimeout(type, deleting ? 55 : 95);
+  }
+  type();
+
+  // ─── SCROLL REVEAL ───────────────────────────────────────
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // ─── SKILL BAR ANIMATION ─────────────────────────────────
+  const barObserver = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.querySelectorAll('.skill-fill').forEach(bar => {
+          bar.style.width = bar.getAttribute('data-width') + '%';
+        });
+      }
+    });
+  }, { threshold: 0.3 });
+  document.querySelectorAll('.skill-category').forEach(el => barObserver.observe(el));
+
+  // ─── COUNTER ANIMATION ───────────────────────────────────
+  const counterObserver = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.querySelectorAll('.stat-num').forEach(el => {
+          const target = parseInt(el.getAttribute('data-target'));
+          let count = 0;
+          const step = Math.ceil(target / 30);
+          const timer = setInterval(() => {
+            count = Math.min(count + step, target);
+            el.textContent = count;
+            if (count >= target) clearInterval(timer);
+          }, 50);
+        });
+        counterObserver.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('.hero-stats').forEach(el => counterObserver.observe(el));
+
+  // ─── PROJECT FILTER ──────────────────────────────────────
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.getAttribute('data-filter');
+      document.querySelectorAll('.project-card').forEach(card => {
+        const match = filter === 'all' || card.getAttribute('data-category') === filter;
+        card.style.opacity = match ? '1' : '0.25';
+        card.style.transform = match ? '' : 'scale(0.96)';
+        card.style.pointerEvents = match ? '' : 'none';
+      });
+    });
+  });
+
+  // ─── TIMELINE TABS ───────────────────────────────────────
+  document.querySelectorAll('.timeline-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.timeline-tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const id = tab.getAttribute('data-tab');
+      document.querySelectorAll('.timeline').forEach(tl => {
+        tl.classList.toggle('hidden', tl.id !== 'timeline-' + id);
+      });
+    });
+  });
+
+  // ─── CHATBOT PLACEHOLDER ─────────────────────────────────
+  const chatInput = document.querySelector('.chat-input');
+  const chatSend  = document.getElementById('chat-send');
+  const chatMsgs  = document.querySelector('.chatbot-messages');
+  const replies   = [
+    "Lourenz is proficient in React, Node.js, PHP, MySQL, and MongoDB!",
+    "Yes! He's currently open to internship and freelance opportunities.",
+    "He's based in the Philippines but open to remote work globally.",
+    "His strongest skill is front-end development, especially React and UI/UX design.",
+    "You can reach him at lourenzjay@email.com for project inquiries!"
+  ];
+  function addMsg(text, type) {
+    const div = document.createElement('div');
+    div.className = `chat-msg ${type}`;
+    div.innerHTML = `<div class="chat-bubble">${text}</div>`;
+    chatMsgs.appendChild(div);
+    chatMsgs.scrollTop = chatMsgs.scrollHeight;
+  }
+  function sendChat() {
+    const val = chatInput.value.trim();
+    if (!val) return;
+    addMsg(val, 'user');
+    chatInput.value = '';
+    setTimeout(() => addMsg(replies[Math.floor(Math.random() * replies.length)], 'bot'), 600);
+  }
+  chatSend.addEventListener('click', sendChat);
+  chatInput.addEventListener('keydown', e => { if (e.key === 'Enter') sendChat(); });
+
+  // ─── CONTACT FORM ────────────────────────────────────────
+  document.getElementById('send-btn').addEventListener('click', () => {
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    if (!name || !email) { alert('Please fill in at least your name and email.'); return; }
+    const btn = document.getElementById('send-btn');
+    btn.innerHTML = '<i class="fas fa-check"></i> Message Sent!';
+    btn.style.background = 'var(--success)';
+    setTimeout(() => {
+      btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
+      btn.style.background = '';
+    }, 3000);
+  });
+
+  // ─── BACK TO TOP ─────────────────────────────────────────
+  document.getElementById('back-to-top').addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // ─── SMOOTH SCROLL ───────────────────────────────────────
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('href');
+      if (id === '#') return;
+      const target = document.querySelector(id);
+      if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+    });
+  });
+
+  // ─── FOOTER YEAR ─────────────────────────────────────────
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // ─── ACTIVE NAV ──────────────────────────────────────────
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks  = document.querySelectorAll('.nav-links .nav-link');
+  const navObserver = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        navLinks.forEach(l => {
+          l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id);
+        });
+      }
+    });
+  }, { threshold: 0.4 });
+  sections.forEach(s => navObserver.observe(s));
+  </script>
+</body>
+</html>
